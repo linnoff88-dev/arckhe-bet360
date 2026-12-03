@@ -1,3 +1,5 @@
+[![arckhe-bet360 — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-bet360/)
+
 # Bet360 - Plataforma White-Label de iGaming
 
 > Solucao completa para operadores licenciados de apostas esportivas e jogos online no Brasil e America Latina.

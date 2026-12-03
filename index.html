@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>arckhe-bet360 — ARCKHÉ AI</title>
+<link rel="icon" href="https://linnoff88-dev.github.io/arckhe-bet360/capa/favicon.ico" type="image/x-icon">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Sora,'Segoe UI',system-ui,sans-serif;background:#0a0a14;color:#e8e6e0;min-height:100vh;line-height:1.6}
+.hero{background:radial-gradient(ellipse at 30% 20%,#1a1a2e 0%,#0a0a14 70%);padding:3rem 1.5rem;text-align:center;border-bottom:1px solid #26263a}
+.hero h1{font-size:2.3rem;background:linear-gradient(135deg,#6C67BD,#697B93);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.hero p{color:#AA85B1;margin:1rem auto;max-width:700px}
+.nav{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;padding:1rem}
+.nav a{color:#697B93;text-decoration:none;padding:.5rem 1rem;border:1px solid #26263a;border-radius:8px}
+.nav a:hover{border-color:#6C67BD;color:#6C67BD}
+.wrap{max-width:860px;margin:0 auto;padding:2rem 1.5rem}
+.wrap h2{color:#6C67BD;font-size:1.3rem;margin:1.8rem 0 .8rem;border-bottom:1px solid #26263a;padding-bottom:.4rem}
+.wrap h3{color:#AA85B1;font-size:1.05rem;margin:1rem 0 .5rem}
+.wrap p{margin:.8rem 0}
+.wrap strong{color:#AA85B1}
+.wrap a{color:#697B93}
+.wrap ul,.wrap ol{margin:.8rem 0 .8rem 1.3rem}
+.wrap li{margin:.4rem 0}
+pre{background:#14141f;border:1px solid #26263a;border-radius:8px;padding:1rem;overflow-x:auto;margin:1rem 0;font-size:.85rem;color:#d8b4fe}
+code{background:#1a1a2e;padding:.1rem .3rem;border-radius:4px;color:#AA85B1;font-size:.9em}
+table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.88rem}
+th{background:#14141f;color:#6C67BD;text-align:left;padding:.6rem;border:1px solid #26263a}
+td{padding:.6rem;border:1px solid #26263a;color:#c7c2d0}
+img{max-width:100%;height:auto;border-radius:8px;margin:1rem 0}
+.rodape{text-align:center;padding:2rem;color:#6b6880;font-size:.85rem}
+.rodape a{color:#697B93}
+</style>
+</head>
+<body>
+<div class="hero"><h1>arckhe-bet360</h1><p>&gt; Solucao completa para operadores licenciados de apostas esportivas e jogos online no Brasil e America Latina.</p></div>
+<div class="nav"><a href="https://linnoff88-dev.github.io/arckhe-bet360/">Início</a><a href="https://linnoff88-dev.github.io/arckhe-bet360/guia/">Guia</a></div>
+<div class="wrap">
+<p><a href="capa/capa.png">![arckhe-bet360 — ARCKHÉ AI</a>](https://linnoff88-dev.github.io/arckhe-bet360/)</p>
+<h1>Bet360 - Plataforma White-Label de iGaming</h1>
+<p>> Solucao completa para operadores licenciados de apostas esportivas e jogos online no Brasil e America Latina.</p>
+<p><a href="https://img.shields.io/badge/License-MIT-yellow.svg">![License: MIT</a>](https://opensource.org/licenses/MIT)</p>
+<p><a href="https://img.shields.io/badge/PRs-welcome-brightgreen.svg">![PRs Welcome</a>](http://makeapullrequest.com)</p>
+<p>---</p>
+<h2>Sobre o Projeto</h2>
+<p>O <strong>Bet360</strong> e uma plataforma White-Label B2B de iGaming que fornece tecnologia completa para operadores licenciados operarem sua propria marca de apostas. O produto foi projetado desde o inicio para atender aos requisitos regulatorios da Lei 14.790/2023 (Brasil) e regulamentacoes internacionais.</p>
+<h3>Modelo de Negocio</h3>
+<table>
+<tr><th>Aspecto</th><th>Descricao</th></tr>
+<tr><th>**Tipo**</th><th>White-Label SaaS B2B</th></tr>
+<tr><th>**Clientes**</th><th>Operadores com licenca SPA/MF (Brasil), CONAJZAR (Paraguai)</th></tr>
+<tr><th>**Receita**</th><th>Taxa de setup + Mensalidade + Revenue share (GGR)</th></tr>
+<tr><th>**Diferencial**</th><th>Jogos proprios (sem royalties) + Compliance nativo</th></tr>
+</table>
+<h3>Mercados-Alvo</h3>
+<ul>
+<li><strong>Brasil</strong>: 183+ operadores licenciados (Jan 2026)</li>
+<li><strong>Paraguai</strong>: Mercado em abertura (Lei 7438/2025)</li>
+<li><strong>Outros LATAM</strong>: Expansao futura</li>
+</ul>
+<p>---</p>
+<h2>Documentacao</h2>
+<table>
+<tr><th>Documento</th><th>Descricao</th></tr>
+<tr><th>[PRD.md](doc/PRD.md)</th><th>Product Requirements Document - Requisitos funcionais e nao-funcionais</th></tr>
+<tr><th>[ARCHITECTURE.md](doc/architecture/ARCHITECTURE.md)</th><th>Arquitetura tecnica detalhada</th></tr>
+<tr><th>[BRAZIL_COMPLIANCE.md](doc/compliance/BRAZIL_COMPLIANCE.md)</th><th>Requisitos regulatorios Brasil (Lei 14.790/2023)</th></tr>
+<tr><th>[OPEN_SOURCE_REPOS_ANALYSIS.md](doc/research/OPEN_SOURCE_REPOS_ANALYSIS.md)</th><th>Analise de repositorios open source para jogos</th></tr>
+</table>
+<p>---</p>
+<h2>Funcionalidades</h2>
+<h3>Modulo de Autenticacao e KYC</h3>
+<ul>
+<li>Cadastro com validacao de CPF</li>
+<li>Biometria facial obrigatoria</li>
+<li>Verificacao de documentos (CNH/RG)</li>
+<li>Revalidacao periodica (7 dias)</li>
+<li>Deteccao de PEPs</li>
+<li>2FA (TOTP/SMS)</li>
+</ul>
+<h3>Modulo de Carteira (Wallet)</h3>
+<ul>
+<li>Multi-moeda: BRL, PYG, USD, USDT</li>
+<li>Depositos via PIX (instantaneo)</li>
+<li>Depositos via Tigo Money (Paraguai)</li>
+<li>Saques em ate 120 minutos (lei)</li>
+<li>Bonus wallet separado</li>
+<li>Conversao automatica de moedas</li>
+</ul>
+<h3>Modulo de Jogos</h3>
+<ul>
+<li><strong>Crash/Aviator</strong>: Jogo de multiplicador crescente</li>
+<li><strong>Mines</strong>: Campo minado com apostas</li>
+<li><strong>Plinko</strong>: Jogo de fisica com multiplicadores</li>
+<li><strong>Dice</strong>: Dados provably fair</li>
+<li><strong>Slots</strong>: Caca-niqueis HTML5 customizaveis</li>
+<li><strong>Blackjack</strong>: Cartas classico</li>
+<li><strong>Roulette</strong>: Roleta europeia</li>
+</ul>
+<p>Todos os jogos implementam <strong>Provably Fair</strong> para garantir transparencia e verificabilidade.</p>
+<h3>Modulo de Jogo Responsavel</h3>
+<ul>
+<li>Limites de deposito (diario/semanal/mensal)</li>
+<li>Limites de perda</li>
+<li>Limites de tempo de sessao</li>
+<li>Autoexclusao temporaria e permanente</li>
+<li>Reality check (alertas periodicos)</li>
+<li>Integracao com Plataforma Centralizada (gov.br)</li>
+</ul>
+<h3>Modulo de Compliance (AML)</h3>
+<ul>
+<li>Classificacao de risco de usuarios</li>
+<li>Deteccao de padroes suspeitos</li>
+<li>Verificacao de PEPs</li>
+<li>Relatorios automaticos COAF/SISCOAF</li>
+<li>Logs de auditoria (5 anos)</li>
+</ul>
+<h3>Painel Administrativo</h3>
+<ul>
+<li>Dashboard com metricas de GGR</li>
+<li>Gestao de usuarios</li>
+<li>Gestao de jogos (RTP configuravel)</li>
+<li>Aprovacao de saques</li>
+<li>Relatorios de compliance</li>
+<li>Configuracao white-label (branding)</li>
+</ul>
+<h3>Multi-Tenancy</h3>
+<ul>
+<li>Isolamento de dados por operador</li>
+<li>Database-per-tenant (enterprise)</li>
+<li>Customizacao de marca (logo, cores, dominio)</li>
+<li>Onboarding automatizado</li>
+</ul>
+<p>---</p>
+<h2>Stack Tecnologico</h2>
+<h3>Backend</h3>
+<ul>
+<li><strong>Runtime</strong>: Node.js 20 LTS</li>
+<li><strong>Framework</strong>: NestJS 10</li>
+<li><strong>ORM</strong>: Prisma</li>
+<li><strong>Linguagem</strong>: TypeScript</li>
+</ul>
+<h3>Frontend</h3>
+<ul>
+<li><strong>Framework</strong>: Next.js 14 (App Router)</li>
+<li><strong>Styling</strong>: Tailwind CSS 3</li>
+<li><strong>State</strong>: Zustand</li>
+<li><strong>Components</strong>: shadcn/ui</li>
+</ul>
+<h3>Databases</h3>
+<ul>
+<li><strong>Relacional</strong>: PostgreSQL 16</li>
+<li><strong>Cache</strong>: Redis 7</li>
+<li><strong>Logs</strong>: MongoDB 7</li>
+<li><strong>Analytics</strong>: ClickHouse</li>
+</ul>
+<h3>Infraestrutura</h3>
+<ul>
+<li><strong>Cloud</strong>: AWS (sa-east-1 - Sao Paulo)</li>
+<li><strong>Container</strong>: Kubernetes (EKS)</li>
+<li><strong>CDN</strong>: CloudFlare</li>
+<li><strong>CI/CD</strong>: GitHub Actions</li>
+</ul>
+<p>---</p>
+<h2>Estrutura do Projeto</h2>
+<pre>
+bet360/
+├── apps/
+│   ├── api/                    # Backend NestJS
+│   ├── web/                    # Frontend Next.js (Player)
+│   ├── admin/                  # Frontend Next.js (Admin)
+│   └── mobile/                 # React Native
+├── packages/
+│   ├── ui/                     # Componentes compartilhados
+│   ├── utils/                  # Utilitarios
+│   ├── types/                  # TypeScript types
+│   └── games/                  # Game engines
+│       ├── crash/
+│       ├── mines/
+│       ├── plinko/
+│       ├── dice/
+│       └── slots/
+├── infra/
+│   ├── terraform/              # IaC
+│   ├── kubernetes/             # K8s manifests
+│   └── docker/                 # Dockerfiles
+├── doc/                        # Documentacao
+│   ├── PRD.md
+│   ├── architecture/
+│   ├── compliance/
+│   └── research/
+├── scripts/                    # Scripts de automacao
+└── docker-compose.yml          # Dev environment
+</pre>
+<p>---</p>
+<h2>Requisitos de Certificacao</h2>
+<p>Para uso em producao regulada, a plataforma deve ser certificada por laboratorio reconhecido pela SPA/MF:</p>
+<ul>
+<li><a href="https://gaminglabs.com/">GLI (Gaming Laboratories International)</a></li>
+<li><a href="https://bmm.com/">BMM Testlabs</a></li>
+<li><a href="https://itechlabs.com/">iTech Labs</a></li>
+</ul>
+<p>Certificacoes necessarias:</p>
+<ul>
+<li>RNG (Random Number Generator)</li>
+<li>RTP (Return to Player)</li>
+<li>Seguranca da plataforma</li>
+<li>Integracao de pagamentos</li>
+</ul>
+<p>---</p>
+<h2>Fases de Desenvolvimento</h2>
+<h3>Fase 1: MVP</h3>
+<ul>
+<li>Autenticacao + KYC basico</li>
+<li>Carteira BRL + PIX</li>
+<li>3 jogos: Crash, Mines, Dice</li>
+<li>Admin basico</li>
+<li>1 tenant demo</li>
+</ul>
+<h3>Fase 2: Compliance Completo</h3>
+<ul>
+<li>KYC completo (biometria, PEP, AML)</li>
+<li>Jogo Responsavel (todos os limites)</li>
+<li>Integracao SISCOAF</li>
+<li>+2 jogos: Plinko, Slot</li>
+</ul>
+<h3>Fase 3: Multi-Jurisdicao</h3>
+<ul>
+<li>Multi-moeda (BRL, PYG, USD, USDT)</li>
+<li>Pagamentos Paraguai (Tigo Money)</li>
+<li>Multi-idioma (PT-BR, ES)</li>
+<li>+3 jogos</li>
+</ul>
+<h3>Fase 4: Enterprise</h3>
+<ul>
+<li>Certificacao GLI/BMM</li>
+<li>Sports betting module</li>
+<li>Mobile apps</li>
+<li>Analytics avancado</li>
+</ul>
+<p>---</p>
+<h2>Integradores de Terceiros</h2>
+<h3>Pagamentos</h3>
+<table>
+<tr><th>Provedor</th><th>Metodo</th><th>Pais</th></tr>
+<tr><th>[Efi Bank](https://efipay.bet/)</th><th>PIX</th><th>Brasil</th></tr>
+<tr><th>[Zro Bank](https://zrobank.com.br/)</th><th>PIX</th><th>Brasil</th></tr>
+<tr><th>[Tigo Money](https://www.tigomoney.com/)</th><th>Wallet</th><th>Paraguai</th></tr>
+<tr><th>Binance Pay</th><th>Crypto</th><th>Global</th></tr>
+</table>
+<h3>KYC/Biometria</h3>
+<table>
+<tr><th>Provedor</th><th>Servico</th></tr>
+<tr><th>[Legitimuz](https://legitimuz.com/)</th><th>Biometria + Documentos</th></tr>
+<tr><th>[Veriff](https://www.veriff.com/)</th><th>Alternativa</th></tr>
+<tr><th>[Onfido](https://onfido.com/)</th><th>Alternativa</th></tr>
+</table>
+<h3>Compliance</h3>
+<table>
+<tr><th>Sistema</th><th>Descricao</th></tr>
+<tr><th>SISCOAF</th><th>Relatorios AML Brasil</th></tr>
+<tr><th>Plataforma Autoexclusao</th><th>Gov.br</th></tr>
+</table>
+<p>---</p>
+<h2>Repositorios de Referencia</h2>
+<p>Repositorios open source usados como base para os jogos:</p>
+<table>
+<tr><th>Jogo</th><th>Repositorio</th><th>Licenca</th></tr>
+<tr><th>Slots</th><th>[johakr/html5-slot-machine](https://github.com/johakr/html5-slot-machine)</th><th>MIT</th></tr>
+<tr><th>Multi-Games</th><th>[LaChance-Lab/Multi-Chain-Casino-Games](https://github.com/LaChance-Lab/Multi-Chain-Casino-Games)</th><th>MIT</th></tr>
+<tr><th>Crash</th><th>[0xalberto/solana-crash-game](https://github.com/0xalberto/solana-crash-game)</th><th>MIT</th></tr>
+<tr><th>Plinko</th><th>[AnsonH/plinko-game](https://github.com/AnsonH/plinko-game)</th><th>MIT</th></tr>
+<tr><th>Casino</th><th>[oanapopescu93/casino](https://github.com/oanapopescu93/casino)</th><th>MIT</th></tr>
+</table>
+<p>Veja a <a href="doc/research/OPEN_SOURCE_REPOS_ANALYSIS.md">analise completa</a> dos repositorios.</p>
+<p>---</p>
+<h2>Referencias Regulatorias</h2>
+<h3>Brasil</h3>
+<ul>
+<li><a href="https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14790.htm">Lei 14.790/2023</a> - Marco regulatorio das apostas</li>
+<li><a href="https://www.legisweb.com.br/legislacao/?id=458565">Portaria SPA/MF 722/2024</a> - Requisitos tecnicos</li>
+<li><a href="https://www.gov.br/fazenda/pt-br/composicao/orgaos/secretaria-de-premios-e-apostas/jogo-responsavel">Jogo Responsavel - MF</a></li>
+<li><a href="https://www.lance.com.br/sites-de-apostas/bets-autorizadas.html">Bets Autorizadas</a> - Lista oficial</li>
+</ul>
+<h3>Paraguai</h3>
+<ul>
+<li><a href="https://www.dnit.gov.py/en/web/portal-institucional/conajzar">CONAJZAR/DNIT</a> - Orgao regulador</li>
+<li><a href="https://igamingbusiness.com/legal-compliance/regulation/paraguay-enacts-regulation-ending-gambling-monopoly/">Lei 7438/2025</a> - Reforma regulatoria</li>
+</ul>
+<h3>Certificacao</h3>
+<ul>
+<li><a href="https://gaminglabs.com/gli-standards/">GLI Standards</a></li>
+<li><a href="https://bmm.com/">BMM Testlabs</a></li>
+<li><a href="https://www.provably.com/">Provably Fair</a></li>
+</ul>
+<p>---</p>
+<h2>Contribuindo</h2>
+<p>Este e um projeto privado. Para contribuir, entre em contato com a equipe.</p>
+<p>---</p>
+<h2>Licenca</h2>
+<p>Este projeto e licenciado sob a licenca MIT - veja o arquivo <a href="LICENSE">LICENSE</a> para detalhes.</p>
+<p>---</p>
+<h2>Contato</h2>
+<p>Para mais informacoes sobre o projeto, entre em contato.</p>
+<p>---</p>
+<p>*Documentacao gerada em 2026-01-20 com BMad Method.*</p>
+</div>
+<div class="rodape">ARCKHÉ AI · <a href="https://github.com/linnoff88-dev/arckhe-bet360">arckhe-bet360</a></div>
+</body>
+</html>
