@@ -1,4 +1,4 @@
-[![arckhe-bet360 — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-bet360/)
+[![arckhe-bet360 — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-bet360/guia/)
 
 # Bet360 - Plataforma White-Label de iGaming
 
